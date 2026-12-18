@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from 'next/script';
 import Link from "next/link";
 import "./globals.css";
 
@@ -30,6 +31,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             research-use-only.
           </p>
         </footer>
+      <Script src="https://quantumaffinitygravity.com/shared/qag-header.js" data-site="QAG SaaS" strategy="afterInteractive" />
       </body>
     </html>
   );
